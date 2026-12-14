@@ -1,0 +1,3 @@
+direction	threshold	TP	TN	FP	FN	accuracy	precision	recall	specificity	f1	mcc
+train_A_test_B	1e-05	197	287553	0	2	1.0000	1.0000	0.9899	1.0000	0.9949	0.9950
+train_B_test_A	1e-04	196	287549	3	3	1.0000	0.9849	0.9849	1.0000	0.9849	0.9849

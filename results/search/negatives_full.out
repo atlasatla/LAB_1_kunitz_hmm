@@ -1,0 +1,252 @@
+# hmmsearch :: search profile(s) against a sequence database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query HMM file:                  results/model/kunitz.hmm
+# target sequence database:        data/uniprot/negatives.fasta
+# per-seq hits tabular output:     results/search/negatives_hits.tbl
+# sequence search space set to:    1000
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       kunitz_12_clean  [M=58]
+Scores for complete sequences (score includes all domains):
+   --- full sequence ---   --- best 1 domain ---    -#dom-
+    E-value  score  bias    E-value  score  bias    exp  N  Sequence              Description
+    ------- ------ -----    ------- ------ -----   ---- --  --------              -----------
+    5.1e-07   25.5   0.0    5.3e-07   25.5   0.0    1.0  1  sp|P84555|TIQ7_RHISA   Kunitz-type serine protease inhibitor 
+    2.1e-05   20.3   0.3    2.2e-05   20.3   0.3    1.0  1  sp|P83605|BMTI4_RHIMP  Kunitz-type serine protease inhibitor 
+    6.8e-05   18.7   0.0    6.8e-05   18.7   0.0    1.0  1  sp|P0DJ63|VKT_OXYMI    Kunitz-type serine protease inhibitor 
+    0.00031   16.6   7.8     0.0016   14.3   8.1    1.9  2  sp|Q09JW4|KUNP1_ARGMO  Monogrin 1 OS=Argas monolakensis OX=34
+    0.00049   16.0   6.2    0.00072   15.4   6.2    1.4  1  sp|Q09JW3|KUNP2_ARGMO  Monogrin 2 OS=Argas monolakensis OX=34
+    0.00052   15.9  16.3     0.0096   11.8   3.7    3.0  2  sp|C0HMD5|HAEM_HAELO   Haemaphysalin OS=Haemaphysalis longico
+    0.00054   15.8   0.6    0.00054   15.8   0.6    2.7  2  sp|P56409|KUNI_ORNMO   Ornithodorin OS=Ornithodoros moubata O
+    0.00066   15.5   6.2    0.00091   15.1   6.2    1.3  1  sp|W6HZ31|IRSPI_IXORI  Kunitz-type serine protease inhibitor 
+      0.001   15.0   0.0      0.001   15.0   0.0    1.1  1  sp|P84556|TIS5_RHISA   Kunitz-type serine protease inhibitor 
+     0.0012   14.7   0.2     0.0045   12.9   0.2    1.9  1  sp|A2QRA0|CHSG_ASPNC   Chitin synthase G OS=Aspergillus niger
+     0.0034   13.3   0.1     0.0034   13.3   0.1    1.0  1  sp|P85039|VKTC8_DABSI  Kunitz-type serine protease inhibitor 
+     0.0036   13.2   0.1     0.0036   13.2   0.1    1.0  1  sp|P0DV02|VKT2L_RADCR  PI-stichotoxin-Hcr2l (Fragment) OS=Rad
+     0.0042   13.0   0.4      0.011   11.6   0.4    1.7  1  sp|P78746|CHSD_ASPFU   Chitin synthase D OS=Aspergillus fumig
+  ------ inclusion threshold ------
+      0.016   11.1   8.3      0.028   10.4   8.3    1.4  1  sp|Q8MVZ2|KUNPM_ORNKA  Savignygrin (-) OS=Ornithodoros kalaha
+      0.017   11.1   8.6      0.028   10.3   8.6    1.4  1  sp|Q8MVZ3|KUNPP_ORNKA  Savignygrin (+) OS=Ornithodoros kalaha
+
+
+Domain annotation for each sequence (and alignments):
+>> sp|P84555|TIQ7_RHISA  Kunitz-type serine protease inhibitor RsTIQ7 (Fragment) OS=Rhipicephalus sanguineus OX=34632 PE
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   25.5   0.0   7.9e-09   5.3e-07       3      25 ..       5      27 ..       3      29 .] 0.91
+
+  Alignments for each domain:
+  == domain 1  score: 25.5 bits;  conditional E-value: 7.9e-09
+       kunitz_12_clean  3 dfCllkadtGpCrallkRyfynv 25
+                          + C+  ad GpC+a+++ ++ynv
+  sp|P84555|TIQ7_RHISA  5 SQCVPTADPGPCKAYIPMWWYNV 27
+                          57********************8 PP
+
+>> sp|P83605|BMTI4_RHIMP  Kunitz-type serine protease inhibitor 4 (Fragment) OS=Rhipicephalus microplus OX=6941 PE=1 SV=
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   20.3   0.3   3.3e-07   2.2e-05       2      22 ..       5      25 .]       4      25 .] 0.94
+
+  Alignments for each domain:
+  == domain 1  score: 20.3 bits;  conditional E-value: 3.3e-07
+        kunitz_12_clean  2 edfCllkadtGpCrallkRyf 22
+                           e+ C l+++tGpC +++ Ry+
+  sp|P83605|BMTI4_RHIMP  5 ESTCYLPKETGPCVGYFFRYY 25
+                           789*****************9 PP
+
+>> sp|P0DJ63|VKT_OXYMI  Kunitz-type serine protease inhibitor OMI (Fragment) OS=Oxyuranus microlepidotus OX=111177 PE=1 
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   18.7   0.0     1e-06   6.8e-05       2      18 ..       1      17 []       1      17 [] 0.92
+
+  Alignments for each domain:
+  == domain 1  score: 18.7 bits;  conditional E-value: 1e-06
+      kunitz_12_clean  2 edfCllkadtGpCrall 18
+                         +dfC l+++ GpCra +
+  sp|P0DJ63|VKT_OXYMI  1 KDFCHLPPKPGPCRAAI 17
+                         59*************86 PP
+
+>> sp|Q09JW4|KUNP1_ARGMO  Monogrin 1 OS=Argas monolakensis OX=34602 GN=AM-30A PE=1 SV=1
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 ?    1.1   0.2      0.31        21      27      41 ..       5      19 ..       3      24 .. 0.84
+   2 !   14.3   8.1   2.4e-05    0.0016      19      57 ..      23      64 ..       8      65 .. 0.77
+
+  Alignments for each domain:
+  == domain 1  score: 1.1 bits;  conditional E-value: 0.31
+        kunitz_12_clean 27 ekqCeeFvYGGCegn 41
+                           ++ C   +  GC+g+
+  sp|Q09JW4|KUNP1_ARGMO  5 TRRCGYLMMRGCRGD 19
+                           6889999999**997 PP
+
+  == domain 2  score: 14.3 bits;  conditional E-value: 2.4e-05
+        kunitz_12_clean 19 kR.yfynvtekqCee..FvYGGCegnkNnfeteEeCkkaCed 57
+                           +R + +n +ek+C++   + G   + +N fet+ +C++ Ce+
+  sp|Q09JW4|KUNP1_ARGMO 23 TRaWGFNYEEKKCQQetVICGTGGAPRNAFETKQDCDALCEG 64
+                           34388********8533677888889**************75 PP
+
+>> sp|Q09JW3|KUNP2_ARGMO  Monogrin 2 OS=Argas monolakensis OX=34602 GN=AM-30B PE=1 SV=1
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   15.4   6.2   1.1e-05   0.00072      13      56 ..      35      83 ..      25      85 .. 0.79
+
+  Alignments for each domain:
+  == domain 1  score: 15.4 bits;  conditional E-value: 1.1e-05
+        kunitz_12_clean 13 pCral...lkRyfynvtekqCee..FvYGGCegnkNnfeteEeCkkaCe 56
+                           +Cr+     k + +n +ek+C++   + G   + +N fet+ +C++ C+
+  sp|Q09JW3|KUNP2_ARGMO 35 RCRGDtteTKAWGFNYEEKKCQKetVICGTGGAPRNAFETKKDCDALCK 83
+                           6776411146799********8532677888889**************7 PP
+
+>> sp|C0HMD5|HAEM_HAELO  Haemaphysalin OS=Haemaphysalis longicornis OX=44386 PE=1 SV=1
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !    8.8   4.9    0.0012     0.082       8      57 ..      36      86 ..      27      87 .. 0.74
+   2 !   11.8   3.7   0.00014    0.0096       3      56 ..      88     146 ..      86     148 .. 0.72
+
+  Alignments for each domain:
+  == domain 1  score: 8.8 bits;  conditional E-value: 0.0012
+       kunitz_12_clean  8 kadtGpCral..lkRyf..ynvtekqCeeFvYGGCegnkNnfeteEeCkkaCed 57
+                          k+ tG Cr    l+ +   yn+ +k+C +  Y  C  ++  fe++E C ++C++
+  sp|C0HMD5|HAEM_HAELO 36 KSATGNCRNGndLPSWLygYNNITKKCVQ--YPTCF-KRLAFESNEICLETCNK 86
+                          56789999642255654237999999986..88996.7889***********75 PP
+
+  == domain 2  score: 11.8 bits;  conditional E-value: 0.00014
+       kunitz_12_clean   3 dfCllkadtGpCrallkRyf.ynvtekqCe...eFvYGGCe.gnkNnfeteEeCkkaCe 56 
+                           + Cl++++tG+     + y+ yn  ++ C+   +  +      +kN f++eEeC++ C 
+  sp|C0HMD5|HAEM_HAELO  88 SRCLQPPETGIFDIGWSTYYvYNSRKNMCKpvkKMKFRKTTsKQKNLFNSEEECQQECM 146
+                           6799999999987555555559*******822234555554056789***********5 PP
+
+>> sp|P56409|KUNI_ORNMO  Ornithodorin OS=Ornithodoros moubata OX=6938 PE=1 SV=1
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 ?    1.3   2.1      0.29        19      44      55 ..      39      50 ..       5      53 .. 0.86
+   2 !   15.8   0.6   8.1e-06   0.00054      21      56 ..      80     114 ..      61     115 .. 0.84
+
+  Alignments for each domain:
+  == domain 1  score: 1.3 bits;  conditional E-value: 0.29
+       kunitz_12_clean 44 nfeteEeCkkaC 55
+                           + ++ eC++aC
+  sp|P56409|KUNI_ORNMO 39 GYASQHECQQAC 50
+                          688999999999 PP
+
+  == domain 2  score: 15.8 bits;  conditional E-value: 8.1e-06
+       kunitz_12_clean  21 yfynvtekqCeeFvYGGCegnkNnfeteEeCkkaCe 56 
+                            +y+   k+C+      C + +N fe+e eC+ aC+
+  sp|P56409|KUNI_ORNMO  80 TYYDSDSKTCKVLA-ASCPSGENTFESEVECQVACG 114
+                           59********9866.78******************5 PP
+
+>> sp|W6HZ31|IRSPI_IXORI  Kunitz-type serine protease inhibitor IrSPI OS=Ixodes ricinus OX=34613 GN=SPI PE=1 SV=2
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   15.1   6.2   1.4e-05   0.00091      20      55 ..      44      78 ..      22      81 .. 0.84
+
+  Alignments for each domain:
+  == domain 1  score: 15.1 bits;  conditional E-value: 1.4e-05
+        kunitz_12_clean 20 RyfynvtekqCeeFvYGGCegnkNnfeteEeCkkaC 55
+                            y +n++++qCe    G C    N+fete+ C + C
+  sp|W6HZ31|IRSPI_IXORI 44 VYSFNNNTNQCEPLK-GSCGEGVNQFETEDCCRREC 78
+                           488*********975.*******************9 PP
+
+>> sp|P84556|TIS5_RHISA  Kunitz-type serine protease inhibitor RsTIS5 (Fragment) OS=Rhipicephalus sanguineus OX=34632 PE
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   15.0   0.0   1.5e-05     0.001       4      18 ..      10      24 ..       7      25 .] 0.90
+
+  Alignments for each domain:
+  == domain 1  score: 15.0 bits;  conditional E-value: 1.5e-05
+       kunitz_12_clean  4 fCllkadtGpCrall 18
+                          +C +++++GpC+a++
+  sp|P84556|TIS5_RHISA 10 VCYEPKEVGPCKAYV 24
+                          8************97 PP
+
+>> sp|A2QRA0|CHSG_ASPNC  Chitin synthase G OS=Aspergillus niger (strain ATCC MYA-4892 / CBS 513.88 / FGSC A1513) OX=4250
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   12.9   0.2   6.7e-05    0.0045      18      45 ..     323     351 ..     321     354 .. 0.82
+
+  Alignments for each domain:
+  == domain 1  score: 12.9 bits;  conditional E-value: 6.7e-05
+       kunitz_12_clean  18 lkRyfynvtekqCee.FvYGGCegnkNnf 45 
+                           + Ry++  +++qCe  F YG C+  + ++
+  sp|A2QRA0|CHSG_ASPNC 323 MARYYFADKAEQCEDlFDYGKCHLGEDRW 351
+                           89***********96589****8666655 PP
+
+>> sp|P85039|VKTC8_DABSI  Kunitz-type serine protease inhibitor C8 (Fragment) OS=Daboia siamensis OX=343250 PE=1 SV=1
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   13.3   0.1   5.1e-05    0.0034       2      19 ..       4      21 ..       3      23 .] 0.88
+
+  Alignments for each domain:
+  == domain 1  score: 13.3 bits;  conditional E-value: 5.1e-05
+        kunitz_12_clean  2 edfCllkadtGpCrallk 19
+                           + fC l+ad G C a + 
+  sp|P85039|VKTC8_DABSI  4 PKFCYLPADPGECLAHMR 21
+                           78*************986 PP
+
+>> sp|P0DV02|VKT2L_RADCR  PI-stichotoxin-Hcr2l (Fragment) OS=Radianthus crispa OX=3122430 PE=1 SV=1
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   13.2   0.1   5.4e-05    0.0036       3      16 ..       2      15 .]       1      15 [] 0.92
+
+  Alignments for each domain:
+  == domain 1  score: 13.2 bits;  conditional E-value: 5.4e-05
+        kunitz_12_clean  3 dfCllkadtGpCra 16
+                           + Cl+++ +GpC+a
+  sp|P0DV02|VKT2L_RADCR  2 STCLEPKVVGPCKA 15
+                           57***********8 PP
+
+>> sp|P78746|CHSD_ASPFU  Chitin synthase D OS=Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   11.6   0.4   0.00017     0.011      18      45 ..     307     335 ..     305     338 .. 0.82
+
+  Alignments for each domain:
+  == domain 1  score: 11.6 bits;  conditional E-value: 0.00017
+       kunitz_12_clean  18 lkRyfynvtekqCeeFv.YGGCegnkNnf 45 
+                           + +y++  +++qCe F+ YG C+  + ++
+  sp|P78746|CHSD_ASPFU 307 MAKYYFADKAEQCEDFFdYGKCHLGEDRW 335
+                           789***********9876****8666655 PP
+
+>> sp|Q8MVZ2|KUNPM_ORNKA  Savignygrin (-) OS=Ornithodoros kalahariensis OX=1580572 PE=1 SV=1
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 ?   10.4   8.3   0.00041     0.028       5      56 ..      26      80 ..      23      82 .] 0.77
+
+  Alignments for each domain:
+  == domain 1  score: 10.4 bits;  conditional E-value: 0.00041
+        kunitz_12_clean  5 CllkadtGpCra...llkRyfynvtekqCeeFvYGGCegn.kNnfeteEeCkkaCe 56
+                           Cl+++ +G Cr+       + ++++++ C++  Y    g+ kN f++e +CkkaC+
+  sp|Q8MVZ2|KUNPM_ORNKA 26 CLEPSLYG-CRGdedATFGWTFDREDGGCRQGSYCTRFGQpKNYFRSEGDCKKACG 80
+                           66666666.776333456799*************999897467788888******7 PP
+
+>> sp|Q8MVZ3|KUNPP_ORNKA  Savignygrin (+) OS=Ornithodoros kalahariensis OX=1580572 PE=1 SV=1
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 ?   10.3   8.6   0.00042     0.028       5      56 ..      26      80 ..      23      82 .] 0.78
+
+  Alignments for each domain:
+  == domain 1  score: 10.3 bits;  conditional E-value: 0.00042
+        kunitz_12_clean  5 CllkadtGpCra...llkRyfynvtekqCeeFvYGGCegn.kNnfeteEeCkkaCe 56
+                           Cl+++ +G Cr+       + ++++++ C++  Y    g+ kN f++e +CkkaC+
+  sp|Q8MVZ3|KUNPP_ORNKA 26 CLEPSLYG-CRGdedATFGWTFDREDGGCRQGSYCTRFGQpKNYFRSERDCKKACG 80
+                           66666666.776333456799*************999897467788899******7 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (58 nodes)
+Target sequences:                     575105  (208829533 residues searched)
+Passed MSV filter:                     15701  (0.0273011); expected 11502.1 (0.02)
+Passed bias filter:                     9468  (0.0164631); expected 11502.1 (0.02)
+Passed Vit filter:                       401  (0.000697264); expected 575.1 (0.001)
+Passed Fwd filter:                        15  (2.60822e-05); expected 5.8 (1e-05)
+Initial search space (Z):               1000  [as set by --Z on cmdline]
+Domain search space  (domZ):              15  [number of targets reported over threshold]
+# CPU time: 1.56u 0.26s 00:00:01.82 Elapsed: 00:00:03.29
+# Mc/sec: 3677.48
+//
+[ok]

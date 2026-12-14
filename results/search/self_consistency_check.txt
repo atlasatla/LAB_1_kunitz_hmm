@@ -1,0 +1,189 @@
+# hmmsearch :: search profile(s) against a sequence database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query HMM file:                  results/model/kunitz.hmm
+# target sequence database:        results/alignment/kunitz_12_ungapped.fasta
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       kunitz_12_clean  [M=58]
+Scores for complete sequences (score includes all domains):
+   --- full sequence ---   --- best 1 domain ---    -#dom-
+    E-value  score  bias    E-value  score  bias    exp  N  Sequence Description
+    ------- ------ -----    ------- ------ -----   ---- --  -------- -----------
+    5.7e-32   99.3  10.2    6.1e-32   99.2  10.2    1.0  1  1TFX_C    
+    6.4e-32   99.1  10.2    6.9e-32   99.0  10.2    1.0  1  4DTG_K    
+    9.4e-32   98.6   8.7    1.1e-31   98.4   8.7    1.1  1  4BQD_A    
+    1.1e-31   98.4   6.0    1.2e-31   98.3   6.0    1.0  1  4ISO_B    
+    1.2e-31   98.3   4.2    1.3e-31   98.2   4.2    1.0  1  4U32_X    
+    1.5e-31   97.9   6.0    1.7e-31   97.8   6.0    1.0  1  1YC0_I    
+      6e-31   96.0   5.6    6.6e-31   95.9   5.6    1.0  1  1ZR0_B    
+      6e-31   96.0   6.0    6.4e-31   95.9   6.0    1.0  1  1F5R_I    
+    1.1e-30   95.1   5.5    1.2e-30   95.0   5.5    1.0  1  1FAK_I    
+    1.4e-30   94.9   8.2    1.5e-30   94.8   8.2    1.0  1  1CA0_D    
+    3.1e-30   93.7  15.5    3.4e-30   93.6  15.5    1.0  1  6BX8_B    
+    3.4e-29   90.4  14.0    3.6e-29   90.3  14.0    1.0  1  6HAR_E    
+
+
+Domain annotation for each sequence (and alignments):
+>> 1TFX_C  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   99.2  10.2   6.1e-32   6.1e-32       1      57 [.       1      57 [.       1      58 [] 0.97
+
+  Alignments for each domain:
+  == domain 1  score: 99.2 bits;  conditional E-value: 6.1e-32
+  kunitz_12_clean  1 kedfCllkadtGpCrallkRyfynvtekqCeeFvYGGCegnkNnfeteEeCkkaCed 57
+                     k+dfC+l++d G+Cr++++Ryfyn+++kqCe+F YGGC+gn+Nnfet+EeCk++Ced
+           1TFX_C  1 KPDFCFLEEDPGICRGYITRYFYNNQTKQCERFKYGGCLGNMNNFETLEECKNICED 57
+                     58*****************************************************86 PP
+
+>> 4DTG_K  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   99.0  10.2   6.9e-32   6.9e-32       1      57 [.       2      58 ..       2      59 .. 0.97
+
+  Alignments for each domain:
+  == domain 1  score: 99.0 bits;  conditional E-value: 6.9e-32
+  kunitz_12_clean  1 kedfCllkadtGpCrallkRyfynvtekqCeeFvYGGCegnkNnfeteEeCkkaCed 57
+                     k+dfC+l++d G+Cr++++Ryfyn+++kqCe+F YGGC+gn+Nnfet+EeCk++Ced
+           4DTG_K  2 KPDFCFLEEDPGICRGYITRYFYNNQTKQCERFKYGGCLGNMNNFETLEECKNICED 58
+                     58*****************************************************86 PP
+
+>> 4BQD_A  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   98.4   8.7   1.1e-31   1.1e-31       1      57 [.      21      77 ..      21      78 .] 0.97
+
+  Alignments for each domain:
+  == domain 1  score: 98.4 bits;  conditional E-value: 1.1e-31
+  kunitz_12_clean  1 kedfCllkadtGpCrallkRyfynvtekqCeeFvYGGCegnkNnfeteEeCkkaCed 57
+                     +++fC++kad+GpC+a++kR+f+n++++qCeeF+YGGCegn+N+fe++EeCkk+C++
+           4BQD_A 21 MHSFCAFKADDGPCKAIMKRFFFNIFTRQCEEFIYGGCEGNQNRFESLEECKKMCTR 77
+                     689****************************************************86 PP
+
+>> 4ISO_B  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   98.3   6.0   1.2e-31   1.2e-31       2      57 ..       3      58 ..       2      59 .. 0.97
+
+  Alignments for each domain:
+  == domain 1  score: 98.3 bits;  conditional E-value: 1.2e-31
+  kunitz_12_clean  2 edfCllkadtGpCrallkRyfynvtekqCeeFvYGGCegnkNnfeteEeCkkaCed 57
+                     ed+Cl+++++G+Cr++++R++y+ te++C++FvYGGC+gnkNn+ +eEeC+ aC++
+           4ISO_B  3 EDYCLASNKVGRCRGSFPRWYYDPTEQICKSFVYGGCLGNKNNYLREEECILACRG 58
+                     8*****************************************************86 PP
+
+>> 4U32_X  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   98.2   4.2   1.3e-31   1.3e-31       2      55 ..       1      54 []       1      54 [] 0.99
+
+  Alignments for each domain:
+  == domain 1  score: 98.2 bits;  conditional E-value: 1.3e-31
+  kunitz_12_clean  2 edfCllkadtGpCrallkRyfynvtekqCeeFvYGGCegnkNnfeteEeCkkaC 55
+                     +dfCl+++ +G+Cra+++R++ynvt+++C+ FvYGGC+gn+Nn+ t+EeC k+C
+           4U32_X  1 HDFCLVSKVVGRCRASMPRWWYNVTDGSCQLFVYGGCDGNSNNYLTKEECLKKC 54
+                     79**************************************************** PP
+
+>> 1YC0_I  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   97.8   6.0   1.7e-31   1.7e-31       2      57 ..      10      65 ..       9      66 .] 0.97
+
+  Alignments for each domain:
+  == domain 1  score: 97.8 bits;  conditional E-value: 1.7e-31
+  kunitz_12_clean  2 edfCllkadtGpCrallkRyfynvtekqCeeFvYGGCegnkNnfeteEeCkkaCed 57
+                     ed+Cl+++++G+Cr++++R++y+ te++C++FvYGGC+gnkNn+ +eEeC+ aC++
+           1YC0_I 10 EDYCLASNKVGRCRGSFPRWYYDPTEQICKSFVYGGCLGNKNNYLREEECILACRG 65
+                     8*****************************************************86 PP
+
+>> 1ZR0_B  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   95.9   5.6   6.6e-31   6.6e-31       2      57 ..       6      61 ..       5      62 .. 0.97
+
+  Alignments for each domain:
+  == domain 1  score: 95.9 bits;  conditional E-value: 6.6e-31
+  kunitz_12_clean  2 edfCllkadtGpCrallkRyfynvtekqCeeFvYGGCegnkNnfeteEeCkkaCed 57
+                     +++Cll+ d+GpCrall Ry+y++++++C++F+YGGCegn+Nnf+t+E+C++aC++
+           1ZR0_B  6 AEICLLPLDYGPCRALLLRYYYDRYTQSCRQFLYGGCEGNANNFYTWEACDDACWR 61
+                     69****************************************************97 PP
+
+>> 1F5R_I  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   95.9   6.0   6.4e-31   6.4e-31       2      56 ..       2      56 ..       1      57 [] 0.97
+
+  Alignments for each domain:
+  == domain 1  score: 95.9 bits;  conditional E-value: 6.4e-31
+  kunitz_12_clean  2 edfCllkadtGpCrallkRyfynvtekqCeeFvYGGCegnkNnfeteEeCkkaCe 56
+                     +dfCl++++tGpC+a + Ryfyn++++ C++FvYGGC++++Nnf+++E+C+++C+
+           1F5R_I  2 PDFCLEPPYTGPCKARIIRYFYNAKAGLCQTFVYGGCRAKRNNFKSAEDCMRTCG 56
+                     8*****************************************************6 PP
+
+>> 1FAK_I  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   95.0   5.5   1.2e-30   1.2e-30       2      55 ..       2      55 .]       1      55 [] 0.99
+
+  Alignments for each domain:
+  == domain 1  score: 95.0 bits;  conditional E-value: 1.2e-30
+  kunitz_12_clean  2 edfCllkadtGpCrallkRyfynvtekqCeeFvYGGCegnkNnfeteEeCkkaC 55
+                     +dfCl+++++GpCral+ Ryfyn++++ C++F+YGGC++++Nnfe++E+C+++C
+           1FAK_I  2 PDFCLEPPYDGPCRALHLRYFYNAKAGLCQTFYYGGCLAKRNNFESAEDCMRTC 55
+                     7***************************************************** PP
+
+>> 1CA0_D  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   94.8   8.2   1.5e-30   1.5e-30       3      55 ..       1      53 [.       1      54 [] 0.98
+
+  Alignments for each domain:
+  == domain 1  score: 94.8 bits;  conditional E-value: 1.5e-30
+  kunitz_12_clean  3 dfCllkadtGpCrallkRyfynvtekqCeeFvYGGCegnkNnfeteEeCkkaC 55
+                     ++C+++a+tGpCra+++R++++vte++C+ F+YGGC gn+Nnf+teE+C+++C
+           1CA0_D  1 EVCSEQAETGPCRAMISRWYFDVTEGKCAPFFYGGCGGNRNNFDTEEYCMAVC 53
+                     69*************************************************** PP
+
+>> 6BX8_B  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   93.6  15.5   3.4e-30   3.4e-30       1      55 [.       1      55 []       1      55 [] 0.99
+
+  Alignments for each domain:
+  == domain 1  score: 93.6 bits;  conditional E-value: 3.4e-30
+  kunitz_12_clean  1 kedfCllkadtGpCrallkRyfynvtekqCeeFvYGGCegnkNnfeteEeCkkaC 55
+                     +++fC++kad+GpCra++kR+f+n++++qCeeF+YGGCegn+N+fe++EeCkk+C
+           6BX8_B  1 MHSFCAFKADDGPCRACMKRFFFNIFTRQCEEFCYGGCEGNQNRFESLEECKKMC 55
+                     689**************************************************** PP
+
+>> 6HAR_E  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   90.3  14.0   3.6e-29   3.6e-29       3      55 ..       1      53 [.       1      54 [] 0.98
+
+  Alignments for each domain:
+  == domain 1  score: 90.3 bits;  conditional E-value: 3.6e-29
+  kunitz_12_clean  3 dfCllkadtGpCrallkRyfynvtekqCeeFvYGGCegnkNnfeteEeCkkaC 55
+                     ++C+++a+tGpCra+++R++++vte++C+ F+YGGC gn+Nnf+teE+C+++C
+           6HAR_E  1 EVCSEQAETGPCRACFSRWYFDVTEGKCAPFCYGGCGGNRNNFDTEEYCMAVC 53
+                     69*************************************************** PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (58 nodes)
+Target sequences:                         12  (714 residues searched)
+Passed MSV filter:                        12  (1); expected 0.2 (0.02)
+Passed bias filter:                       12  (1); expected 0.2 (0.02)
+Passed Vit filter:                        12  (1); expected 0.0 (0.001)
+Passed Fwd filter:                        12  (1); expected 0.0 (1e-05)
+Initial search space (Z):                 12  [actual number of targets]
+Domain search space  (domZ):              12  [number of targets reported over threshold]
+# CPU time: 0.00u 0.00s 00:00:00.00 Elapsed: 00:00:00.00
+# Mc/sec: 31.24
+//
+[ok]

@@ -1,0 +1,7 @@
+data/raw/
+data/pdb/
+data/uniprot/
+results/blast_check/
+results/cluster/tmp/
+*.tmp
+__pycache__/
